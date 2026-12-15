@@ -22,9 +22,37 @@
 
             }
         }
+        static void Ristkülik()
+        {
+
+        }
+
         static void Main(string[] args)
         {
-            Console.WriteLine("");
+            Console.WriteLine("Kirjuta mis kujundi soovid näha!");
+            Console.WriteLine("On võimalik teha püramiidi, ristküliku, ruud ja trapetsi");
+            string input = Console.ReadLine();
+            if (input == "Püramiid")
+            {
+                Püramiid();
+            }
+            else if (input == "Ristkülik")
+            {
+                Ristkülik();
+            }
+            else if (input == "Ruut")
+            {
+                Ruut();
+            }
+            else if (input == "Trapets")
+            {
+                Trapets();
+            }
+            else
+            {
+                Console.WriteLine("Midagi läks valesti, proovi kirjutada kujundi nimetus " +
+                    "nimetavas käändes ja suure algustähega!");
+            }
         }
     }
 }

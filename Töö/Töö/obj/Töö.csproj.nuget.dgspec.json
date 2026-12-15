@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\opilane\\source\\repos\\Töö\\Töö\\Töö\\Töö.csproj": {}
+    "C:\\Users\\opilane\\source\\repos\\tooGeomeetrilisedKujundid\\Töö\\Töö\\Töö.csproj": {}
   },
   "projects": {
-    "C:\\Users\\opilane\\source\\repos\\Töö\\Töö\\Töö\\Töö.csproj": {
+    "C:\\Users\\opilane\\source\\repos\\tooGeomeetrilisedKujundid\\Töö\\Töö\\Töö.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\opilane\\source\\repos\\Töö\\Töö\\Töö\\Töö.csproj",
+        "projectUniqueName": "C:\\Users\\opilane\\source\\repos\\tooGeomeetrilisedKujundid\\Töö\\Töö\\Töö.csproj",
         "projectName": "Töö",
-        "projectPath": "C:\\Users\\opilane\\source\\repos\\Töö\\Töö\\Töö\\Töö.csproj",
+        "projectPath": "C:\\Users\\opilane\\source\\repos\\tooGeomeetrilisedKujundid\\Töö\\Töö\\Töö.csproj",
         "packagesPath": "C:\\Users\\opilane\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\opilane\\source\\repos\\Töö\\Töö\\Töö\\obj\\",
+        "outputPath": "C:\\Users\\opilane\\source\\repos\\tooGeomeetrilisedKujundid\\Töö\\Töö\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
