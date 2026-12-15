@@ -21,18 +21,15 @@
                 Console.Write("\n");
 
             }
-            //ümbermõõt
-            Console.WriteLine("");
 
-            //pindala
         }
         static void Ristkülik()
         {
             int laius, kõrgus;
-            Console.WriteLine("Sisesta ristküliku kõrguse!");
+            Console.WriteLine("Sisesta ristküliku kõrgus!");
             kõrgus = Convert.ToInt32(Console.ReadLine());
 
-            Console.WriteLine("Sisesta ristküliku laiuse!");
+            Console.WriteLine("Sisesta ristküliku laius!");
             laius = Convert.ToInt32(Console.ReadLine());
 
             for (int i = 0; i < kõrgus; i++)
@@ -53,7 +50,7 @@
         static void Ruut()
         {
             int laius;
-            Console.WriteLine("Sisesta ruudu suuruse!");
+            Console.WriteLine("Sisesta ruudu suurus!");
             laius = Convert.ToInt32(Console.ReadLine());
 
             for (int i = 0; i < laius; i++)
@@ -70,7 +67,28 @@
             //Ümbermõõt
             Console.WriteLine("Ruudu ümbermõõt on " + 4 * laius);
         }
+        static void Trapets()
+        {
+            int a, b, c, d;
+            Console.WriteLine("Sisesta trapeti a külg!");
+            a = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine("Sisesta trapeti b külg!");
+            b = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine("Sisesta trapeti c külg!");
+            c = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine("Sisesta trapeti d külg!");
+            d = Convert.ToInt32(Console.ReadLine());
 
+            int ümbermõõt = a + b + c + d;
+            int pindala = (a+c)*b;
+
+            //Pindala
+            Console.WriteLine("Ruudu pindala on " + pindala);
+
+            //Ümbermõõt
+            Console.WriteLine("Ruudu ümbermõõt on " + ümbermõõt);
+
+        }
 
 
         static void Main(string[] args)
@@ -92,7 +110,7 @@
             }
             else if (input == "Trapets")
             {
-                //Trapets();
+                Trapets();
             }
             else
             {
