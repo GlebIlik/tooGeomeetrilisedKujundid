@@ -18,10 +18,10 @@
                 {
                     Console.Write("*");
                 }
-                Console.Write("\n");
-
+                Console.WriteLine();
             }
-
+            int alus = 2 * kõrgus - 1;
+            Console.WriteLine("Ristküliku ümbermõõt on " + 2 * kõrgus + alus);
         }
         static void Ristkülik()
         {
@@ -96,7 +96,7 @@
             Console.WriteLine("Kirjuta mis kujundi soovid näha!");
             Console.WriteLine("On võimalik teha püramiidi, ristküliku, ruud ja trapetsi");
             string input = Console.ReadLine();
-            if (input == "Püramiid")
+            if (input == "Puramiid")
             {
                 Püramiid();
             }
